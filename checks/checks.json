@@ -1,0 +1,189 @@
+{
+  "version": [
+    "26",
+    "3",
+    "0"
+  ],
+  "parts": 49,
+  "solids": 121,
+  "invalid": [],
+  "overlap_mm3": [],
+  "pairs": 1176,
+  "meshes": {
+    "chassis": [
+      true,
+      1,
+      false,
+      0.999739
+    ],
+    "cover": [
+      true,
+      1,
+      false,
+      1.000027
+    ],
+    "mast": [
+      true,
+      1,
+      false,
+      0.999764
+    ],
+    "camera_hood": [
+      true,
+      1,
+      false,
+      0.999951
+    ],
+    "pan_head": [
+      true,
+      1,
+      false,
+      0.999984
+    ],
+    "wheel_hub": [
+      true,
+      1,
+      false,
+      0.999976
+    ],
+    "wheel_tire": [
+      true,
+      1,
+      false,
+      0.999575
+    ],
+    "motor_clamp_A": [
+      true,
+      1,
+      false,
+      1.000037
+    ],
+    "motor_clamp_B": [
+      true,
+      1,
+      false,
+      1.000036
+    ]
+  },
+  "step": {
+    "valid": true,
+    "solids": 121,
+    "volume_ratio": 0.9999992330888878
+  },
+  "probes": 50,
+  "blocked": [],
+  "strap_obstructions": [
+    0.0,
+    0.0
+  ],
+  "drive": {
+    "FL": {
+      "tyre_body": 2.0,
+      "clamp_motor": 0.19999999999999052,
+      "clamp_ground": 39.5,
+      "shaft_hub": 0.10000000000000853
+    },
+    "FR": {
+      "tyre_body": 2.0,
+      "clamp_motor": 0.19999999999999327,
+      "clamp_ground": 39.5,
+      "shaft_hub": 0.10000000000000853
+    },
+    "RL": {
+      "tyre_body": 2.0,
+      "clamp_motor": 0.19999999999999024,
+      "clamp_ground": 39.5,
+      "shaft_hub": 0.10000000000000853
+    },
+    "RR": {
+      "tyre_body": 2.0,
+      "clamp_motor": 0.19999999999999307,
+      "clamp_ground": 39.5,
+      "shaft_hub": 0.10000000000000853
+    }
+  },
+  "camera": {
+    "angles_checked": [
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        -15
+      ],
+      [
+        0,
+        -10
+      ],
+      [
+        0,
+        -5
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        0,
+        25
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        0,
+        35
+      ],
+      [
+        -80,
+        -15
+      ],
+      [
+        -80,
+        35
+      ],
+      [
+        -40,
+        -15
+      ],
+      [
+        -40,
+        35
+      ],
+      [
+        40,
+        -15
+      ],
+      [
+        40,
+        35
+      ],
+      [
+        80,
+        -15
+      ],
+      [
+        80,
+        35
+      ]
+    ],
+    "pairs_tested": 8537,
+    "booleans": 333,
+    "overlaps": [],
+    "board_insertion_and_driver_clearance": true
+  }
+}

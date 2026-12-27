@@ -1,0 +1,6 @@
+.DS_Store
+*.FCBak
+*.FCStd[0-9]*
+__pycache__/
+*.py[cod]
+/frame.jpg

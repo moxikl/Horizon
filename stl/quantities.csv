@@ -1,0 +1,10 @@
+file,qty,material,x_mm,y_mm,z_mm
+chassis.stl,1,petg,332.74,244.0,88.0
+cover.stl,1,petg,254.0,124.0,8.0
+mast.stl,1,petg,48.0,45.99,59.0
+camera_hood.stl,1,petg,36.5,35.6,31.0
+pan_head.stl,1,petg,45.0,58.5,46.0
+wheel_hub.stl,4,petg,81.99,88.4,45.0
+wheel_tire.stl,4,tpu 95a,110.0,109.99,45.0
+motor_clamp_A.stl,2,petg,54.0,47.5,16.0
+motor_clamp_B.stl,2,petg,54.0,47.5,16.0

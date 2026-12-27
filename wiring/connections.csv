@@ -1,0 +1,15 @@
+a,pin_a,connection,pin_b,b
+stock 2s pack,xh 3-pin,6–8.4 v · balance,battery,robot hat v5
+robot hat v5,40-pin,gpio + power,40-pin,pi 5
+robot hat v5,m1 / m2,one motor per port,front / rear,left drive
+robot hat v5,m3 / m4,one motor per port,front / rear,right drive
+robot hat v5,p0 / p1,signal · 5 v · gnd,pan / tilt,mg90s pair
+pi 5,cam/disp 0,22 to 15 pin csi,15-pin,rpi-cam-a
+pi 5,usb-a,usb data + power,usb-c,xiao rp2040
+xiao rp2040,3v3 / gnd,shared power pair,vin / gnd,both tof boards
+xiao rp2040,3v3 / gnd,shared power pair,vcc / gnd,imu + gps
+xiao rp2040,d4 / d5,sda / scl · 3.3 v,sda / scl,both tof + imu
+xiao rp2040,d0,xshut · 0x30,xshut,left tof
+xiao rp2040,d1,xshut · 0x31,xshut,right tof
+xiao rp2040,gnd,address 0x68,ad0,gy-521
+xiao rp2040,d7 / rx,9600 baud · 3.3 v,tx,neo-6m
