@@ -12,6 +12,7 @@ total_time: "11h"
 ![](https://fabricate.hackclub-assets.com/f317cd0a634c28448608e445a06381b4c0702acd2b22ab5815216e0000c905f5/image-png/rover_2.png)
 ![](https://fabricate.hackclub-assets.com/f95b36e96f432b8b98eeb60d8bb8cb3ef6cb3cd35fde366d5cb5fb9a0906e58e/image-png/rover_3.png)
 
+
 worked on the body for project horizon today. designed the whole shell in freecad: pi 5 + robot hat v5 in the front, battery in a tray at the back, motors under the floor held by printed clamps, camera mast, gps antenna on the cover and space for the 4g modem under it. wheels are printed too with tpu tires. added rough dummy shapes of the real modules to check that everything fits before printing anything. came out around 334 x 244 x 287 mm. next step is a test print to check tolerances, then i'll start on the electronics.
 
 **Total time spent: 6h**
@@ -28,6 +29,7 @@ moved the motor clamp bolts to the side to get a bit more ground clearance. also
 # December 26, 2026: added a second servo so the camera
 
 ![](https://fabricate.hackclub-assets.com/9ec80f03d49ea4d7de7097d87fa22c1cf0a08d5b7d8e682800c81f1e4139ee13/image-png/image.png)
+
 ![](https://fabricate.hackclub-assets.com/41afbf4aa37fdeb65a765966edd8c08264de15074dff37612bdf3fcbe475e582/image-png/image.png)
 
 added a second servo so the camera can look up and down. also redesigned the housing to protect the lens and fixed the mounting posts inside. still need to check the fit with the actual servo.
